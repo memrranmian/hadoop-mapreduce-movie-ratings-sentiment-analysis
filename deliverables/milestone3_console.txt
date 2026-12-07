@@ -1,0 +1,87 @@
+mim@DESKTOP-NE7TQR3:/mnt/d/sem-3-studies/Cloud Computing 26/finals/assgn/ccassgn5/ccproj5-1$ hadoop jar SentimentAnalysis.jar SentimentAnalysis /user/mim/m3_input/twitter.json /user/mim/m3_output /user/mim/m3_lexicon/positive_words.txt /user/mim/m3_lexicon/negative_words.txt /user/mim/m3_lexicon/stop_words.txt
+2026-12-08 00:16:44,507 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-08 00:16:44,961 WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+2026-12-08 00:16:45,002 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/mim/.staging/job_1796670786890_0003
+2026-12-08 00:16:45,361 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-08 00:16:45,470 INFO mapreduce.JobSubmitter: number of splits:2
+2026-12-08 00:16:45,759 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796670786890_0003
+2026-12-08 00:16:45,760 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-08 00:16:45,978 INFO conf.Configuration: resource-types.xml not found
+2026-12-08 00:16:45,979 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-08 00:16:46,074 INFO impl.YarnClientImpl: Submitted application application_1796670786890_0003
+2026-12-08 00:16:46,150 INFO mapreduce.Job: The url to track the job: http://DESKTOP-NE7TQR3.localdomain:8088/proxy/application_1796670786890_0003/
+2026-12-08 00:16:46,152 INFO mapreduce.Job: Running job: job_1796670786890_0003
+2026-12-08 00:16:54,331 INFO mapreduce.Job: Job job_1796670786890_0003 running in uber mode : false
+2026-12-08 00:16:54,334 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-08 00:17:14,799 INFO mapreduce.Job:  map 38% reduce 0%
+2026-12-08 00:17:20,853 INFO mapreduce.Job:  map 67% reduce 0%
+2026-12-08 00:17:21,900 INFO mapreduce.Job:  map 82% reduce 0%
+2026-12-08 00:17:22,936 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-08 00:17:33,121 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-08 00:17:34,183 INFO mapreduce.Job: Job job_1796670786890_0003 completed successfully
+2026-12-08 00:17:34,344 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=605017076
+		FILE: Number of bytes written=908365850
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=267128866
+		HDFS: Number of bytes written=288709923
+		HDFS: Number of read operations=14
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=8
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=51842
+		Total time spent by all reduces in occupied slots (ms)=8137
+		Total time spent by all map tasks (ms)=51842
+		Total time spent by all reduce tasks (ms)=8137
+		Total vcore-milliseconds taken by all map tasks=51842
+		Total vcore-milliseconds taken by all reduce tasks=8137
+		Total megabyte-milliseconds taken by all map tasks=53086208
+		Total megabyte-milliseconds taken by all reduce tasks=8332288
+	Map-Reduce Framework
+		Map input records=963800
+		Map output records=963800
+		Map output bytes=298827974
+		Map output materialized bytes=302508532
+		Input split bytes=234
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=3
+		Reduce shuffle bytes=302508532
+		Reduce input records=963800
+		Reduce output records=0
+		Spilled Records=2891400
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=869
+		CPU time spent (ms)=66090
+		Physical memory (bytes) snapshot=993742848
+		Virtual memory (bytes) snapshot=8232812544
+		Total committed heap usage (bytes)=622854144
+		Peak Map Physical memory (bytes)=386486272
+		Peak Map Virtual memory (bytes)=2750537728
+		Peak Reduce Physical memory (bytes)=239312896
+		Peak Reduce Virtual memory (bytes)=2739523584
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=267128632
+	File Output Format Counters 
+		Bytes Written=0
+=== SENTIMENT OUTPUT COUNTS ===
+   125437 /home/mim/deliverables/positive_tweets.json
+   541245 /home/mim/deliverables/negative_tweets.json
+   297118 /home/mim/deliverables/neutral_tweets.json
+   963800 total

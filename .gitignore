@@ -1,0 +1,13 @@
+# Large raw datasets & >100MB generated JSON outputs
+Milestone 2 data- Movie Rating/
+Milestone 3 data-Sentiment analysis/twitter.json.tar.gz
+deliverables/*_tweets.json
+
+# Personal system reference image
+my system name config nd wind.jpg
+
+# Build / OS artifacts
+*.class
+*.jar
+.DS_Store
+Thumbs.db
